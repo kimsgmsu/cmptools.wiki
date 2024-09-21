@@ -9,3 +9,10 @@ _cmptools_ package contains several utility applications useful for computationa
 * makemol.py : Molecule/Crystal editor. It can create a new crystal or modify existing ones.
 
 * convert-format.py : Convert the format of a crystal file.
+
+## Crystal/molecule file formats
+
+cmptools use the following file formats:
+
+* msf : The native crystal file format for cmptools. Uses the XML format.
+* vasp : The format used by VASP package. 
